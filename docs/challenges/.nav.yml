@@ -1,0 +1,11 @@
+nav:
+  - README.md
+  - Active Challenges:
+      - ab_sniffer: ./ab_sniffer
+      - flowradar: ./flowradar
+      - flowprint: ./flowprint
+  - Inactive Challenges:
+      - historical_fingerprinter: ./historical_fingerprinter
+      - dev_fingerprinter: ./dev_fingerprinter
+      - ada_detection: ./ada_detection
+      - humanize_behaviour: ./humanize_behaviour
